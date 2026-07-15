@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_data
+    database: LOU_AIR_DB
+    schema: RAW
+    tables:
+      - name: RAW_FLIGHTS
+      - name: RAW_FUELING_LOGS

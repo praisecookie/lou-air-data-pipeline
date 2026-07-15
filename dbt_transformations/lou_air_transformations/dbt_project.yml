@@ -1,0 +1,26 @@
+name: "lou_air_transformations"
+version: "1.0.0"
+config-version: 2
+
+# This tells dbt which connection to use from your ~/.dbt/profiles.yml file
+profile: "lou_air_transformations"
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  lou_air_transformations:
+    # We will build our staging models as Views (virtual tables)
+    # and our final Marts as physical Tables.
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
