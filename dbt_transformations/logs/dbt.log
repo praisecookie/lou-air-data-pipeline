@@ -1,0 +1,42 @@
+==================== 2026-07-15T14:37:53.716162Z | 019f6636-78a9-7533-ac41-d576ffe14377 ====================
+14:37:53.717803 [info ]: Installing dbt project and profile setup
+14:37:53.725126 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+14:37:53.727094 [info ]: Success Project created successfully!
+14:37:53.727291 [info ]: Info Project name: jaffle_shop
+14:37:53.727307 [info ]: Info Project directory: jaffle_shop
+14:37:53.727692 [info ]: Info Setting up your profile...
+14:37:53.730727 [info ]: Loading ~/.dbt/profiles.yml
+14:37:53.736173 [info ]: Info Creating new profile...
+14:38:36.335554 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+14:42:34.981516 [info ]: Success Profile written to /Users/mac/.dbt/profiles.yml
+14:42:34.989074 [info ]: Validating profile inputs, adapters, and connection
+
+14:42:34.991744 [info ]: dbt-core 2.0.0-alpha.4
+14:42:35.000025 [info ]: Started loading project
+14:42:35.026582 [info ]: Loading ~/.dbt/profiles.yml
+14:42:35.035419 [info ]: Finished loading project [  0.04s]
+14:42:35.036699 [info ]: Started debugging
+14:42:35.036953 [info ]: Debugging profile: dev
+14:42:35.036971 [info ]: Debugging dbt version: 2.0.0-alpha.4
+14:42:35.036978 [info ]: Debugging platform: macos aarch64 (unix)
+14:42:35.037216 [info ]: Debugging adapter type: snowflake (remote)
+14:42:35.053295 [info ]: Debugging dependencies:
+  git: OK
+14:42:35.055454 [info ]: Debugging connection:
+  "account": "QRONPUD-OQ88345",
+  "user": "PRAISECOOKIE",
+  "database": "LOU_AIR_DB",
+  "warehouse": "COMPUTE_WH",
+  "schema": "DBT_TRANSFORM",
+  "role": "ACCOUNTADMIN"
+14:42:51.400022 [info ]: Finished debugging [ 16.36s]
+14:42:51.402280 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the specified database.
+The following error was returned:
+
+[Snowflake] 390100 (08004): Incorrect username or password was specified.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+14:42:51.807959 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [4m 58s]
